@@ -69,6 +69,4 @@ export default tseslint.config([
 ```
 
 
-
-<!-- run `npm install` to install dependencies -->
 <!-- run `npm run dev` to start development server -->
